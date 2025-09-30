@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1, h2 {
+    color: #317EFB;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    background: #317EFB;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+.splash {
+    text-align: center;
+    margin-top: 40vh;
+}
